@@ -6,7 +6,7 @@ export const NUMBERS: { value: number; label: string }[] = [
   { value: 95, label: 'automatic unit tests' },
   { value: 19, label: 'click-through test suites' },
   { value: 3, label: 'shop languages (EN · 繁中 · 简中)' },
-  { value: 12, label: 'admin sections' },
+  { value: 13, label: 'admin sections' },
 ];
 
 // Shares are the count of finished items vs the items still waiting on someone (done + waiting).
@@ -30,7 +30,7 @@ export const LAYERS: Layer[] = [
     done: ['Star ratings on cards and product page', 'Write, edit and delete your own review with photos', 'Admin hides reviews', 'Search suggestions, popular and recent searches'],
     waiting: [] },
   { id: 'admin', name: 'Admin panel', text: 'Everything 9Lab edits without a developer.',
-    done: ['Dashboard with charts and stats', 'Products, options, images, sections, skin types', 'Categories (drag to reorder)', 'Orders, returns, refunds, notes, tracking numbers', 'Coupons, add-on deals, reviews, Notify me', 'Home blocks, pages, menus, settings'],
+    done: ['Dashboard with charts and stats', 'Products, options, images, sections, skin types', 'Categories (drag to reorder)', 'Orders, returns, refunds, notes, tracking numbers', 'Coupons, add-on deals, reviews, Notify me', 'Members: search, points, give a coupon', 'Home blocks, pages, menus, settings'],
     waiting: ['Bento layout for the Page editor and home block editor'] },
   { id: 'lang', name: 'Languages', text: 'English, Traditional Chinese and Simplified Chinese across the shop (no URL prefix; a cookie remembers the choice).',
     done: ['All shop text translated', 'Simplified Chinese generated from Traditional', 'A test that fails when any text is missing a translation'],
