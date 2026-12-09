@@ -7,7 +7,6 @@ const TABS = [
   { page: 'journey/', label: 'Journey' },
   { page: 'checklist/', label: 'Checklist' },
   { page: 'progress/', label: 'Progress' },
-  { page: 'admin/', label: 'Admin' },
   { page: 'money/', label: 'Money flow' },
   { page: 'wireframe/', label: 'Wireframe' },
   { page: 'prototype/', label: 'Prototype' },

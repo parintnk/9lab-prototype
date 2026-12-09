@@ -30,7 +30,7 @@ export const LAYERS: Layer[] = [
     done: ['Star ratings on cards and product page', 'Write, edit and delete your own review with photos', 'Admin hides reviews', 'Search suggestions, popular and recent searches'],
     waiting: [] },
   { id: 'admin', name: 'Admin panel', text: 'Everything 9Lab edits without a developer.',
-    done: ['Dashboard with charts and stats', 'Products, options, images, sections, skin types', 'Categories (drag to reorder)', 'Orders, returns, refunds, notes, tracking numbers', 'Coupons, add-on deals, reviews, Notify me', 'Members: search, points, give a coupon', 'Home blocks, pages, menus, settings', 'Home hero and banner text, and a four-point trust strip', 'Product detail rows with a display kind (highlights, steps, good for)'],
+    done: ['Dashboard with charts and stats', 'Products, options, images, sections, skin types', 'Categories (drag to reorder)', 'Orders, returns, refunds, notes, tracking numbers', 'Coupons, add-on deals, reviews, Notify me', 'Members: search, points, give a coupon', 'Home blocks, pages, menus, settings', 'Home hero and banner text, and a four-point trust strip', 'Product detail rows with a display kind (highlights, steps, good for)', 'Wireframes for all 18 admin screens (Row 5 of the Wireframe)'],
     waiting: ['Bento layout for the Page editor and home block editor'] },
   { id: 'lang', name: 'Languages', text: 'English, Traditional Chinese and Simplified Chinese across the shop (no URL prefix; a cookie remembers the choice).',
     done: ['All shop text translated', 'Simplified Chinese generated from Traditional', 'A test that fails when any text is missing a translation'],
