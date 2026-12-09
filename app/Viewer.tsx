@@ -7,6 +7,7 @@ const TABS = [
   { page: 'journey/', label: 'Journey' },
   { page: 'checklist/', label: 'Checklist' },
   { page: 'progress/', label: 'Progress' },
+  { page: 'admin/', label: 'Admin' },
   { page: 'money/', label: 'Money flow' },
   { page: 'wireframe/', label: 'Wireframe' },
   { page: 'prototype/', label: 'Prototype' },
@@ -14,10 +15,13 @@ const TABS = [
 
 export function Bar({ lang, page, full }: { lang: Lang; page: string; full?: string }) {
   const t = tr(lang);
+  const nav = useRef<HTMLElement>(null);
+  // on a phone the tab row scrolls sideways: bring the open tab into view
+  useEffect(() => { nav.current?.querySelector('[aria-current]')?.scrollIntoView({ inline: 'center', block: 'nearest' }); }, [page]);
   return (
     <header className="bar">
       <Link href={`/${lang}/`} className="logo">9LAB</Link>
-      <nav>
+      <nav ref={nav}>
         {TABS.map((x) => (
           <Link key={x.page} href={`/${lang}/${x.page}`} aria-current={x.page === page ? 'page' : undefined}>{t(x.label)}</Link>
         ))}

@@ -1,10 +1,10 @@
-// Progress page content (English source; translated through i18n/*.json). Figures were checked against the shop repo on 2026-10-31.
+// Progress page content (English source; translated through i18n/*.json). Figures were checked against the shop repo on 2026-11-01.
 export type Layer = { id: string; name: string; text: string; done: string[]; waiting: string[] };
 
 export const NUMBERS: { value: number; label: string }[] = [
-  { value: 17, label: 'database migrations' },
-  { value: 95, label: 'automatic unit tests' },
-  { value: 19, label: 'click-through test suites' },
+  { value: 21, label: 'database migrations' },
+  { value: 122, label: 'automatic unit tests' },
+  { value: 28, label: 'click-through test suites' },
   { value: 3, label: 'shop languages (EN · 繁中 · 简中)' },
   { value: 13, label: 'admin sections' },
 ];
@@ -12,8 +12,8 @@ export const NUMBERS: { value: number; label: string }[] = [
 // Shares are the count of finished items vs the items still waiting on someone (done + waiting).
 export const LAYERS: Layer[] = [
   { id: 'store', name: 'Storefront', text: 'What shoppers see, built to match the prototype screen by screen.',
-    done: ['Home with admin-edited blocks, slides, announcement bar and welcome popup', 'Product list and search with filter, sort and skin-type filter', 'Product page: gallery, options, accordion, reviews', 'Menu drawer, search overlay, mini cart, member menu, floating "+"', 'Footer pages (About, Customer info, Shipping, FAQ)'],
-    waiting: ['Real product photos', 'Real Terms and Privacy text'] },
+    done: ['Home with admin-edited blocks, slides, announcement bar and welcome popup', 'Product list and search with filter, sort and skin-type filter', 'Product page: gallery, options, accordion, reviews', 'Menu drawer, search overlay, mini cart, member menu, floating "+"', 'Footer pages (About, Customer info, Shipping, FAQ)', 'Desktop layout: menu bar, home, filters, product page with benefit, step and tag bands, cart, checkout, member sidebar, sign-in, order page'],
+    waiting: ['Real product photos', 'Real Terms and Privacy text', 'Brand colours and fonts (the desktop cream and sage look is provisional)'] },
   { id: 'member', name: 'Member & sign-in', text: 'One sign-in for everyone: a code sent by SMS. Guest cart and favorites move into the account at sign-in.',
     done: ['Sign in / Sign up with SMS code (rate limited)', 'Profile, birthday, gender, default store', 'My favorite, Browsing history, Back in stock', 'My coupon (claim, use) and points', 'Track my order'],
     waiting: ['SMS provider (Mitake or Every8d): production sends nothing yet'] },
@@ -30,7 +30,7 @@ export const LAYERS: Layer[] = [
     done: ['Star ratings on cards and product page', 'Write, edit and delete your own review with photos', 'Admin hides reviews', 'Search suggestions, popular and recent searches'],
     waiting: [] },
   { id: 'admin', name: 'Admin panel', text: 'Everything 9Lab edits without a developer.',
-    done: ['Dashboard with charts and stats', 'Products, options, images, sections, skin types', 'Categories (drag to reorder)', 'Orders, returns, refunds, notes, tracking numbers', 'Coupons, add-on deals, reviews, Notify me', 'Members: search, points, give a coupon', 'Home blocks, pages, menus, settings'],
+    done: ['Dashboard with charts and stats', 'Products, options, images, sections, skin types', 'Categories (drag to reorder)', 'Orders, returns, refunds, notes, tracking numbers', 'Coupons, add-on deals, reviews, Notify me', 'Members: search, points, give a coupon', 'Home blocks, pages, menus, settings', 'Home hero and banner text, and a four-point trust strip', 'Product detail rows with a display kind (highlights, steps, good for)'],
     waiting: ['Bento layout for the Page editor and home block editor'] },
   { id: 'lang', name: 'Languages', text: 'English, Traditional Chinese and Simplified Chinese across the shop (no URL prefix; a cookie remembers the choice).',
     done: ['All shop text translated', 'Simplified Chinese generated from Traditional', 'A test that fails when any text is missing a translation'],
